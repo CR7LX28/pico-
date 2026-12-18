@@ -59,6 +59,10 @@ docs/*
 !docs/architecture/
 !docs/architecture/agent-harness-v1-overview.md
 
+# Local-only note collections (kept on disk, not published)
+/归档/
+/面经/
+
 # OS files
 .DS_Store
 __MACOSX/
